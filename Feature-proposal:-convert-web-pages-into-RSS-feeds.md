@@ -1,5 +1,3 @@
-# Feature proposal: convert web pages into RSS feeds
-
 An overview of the workflow would looks like this:
 
 1. users make a request to GET /feeds/search with a URL of the page they want to
